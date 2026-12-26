@@ -1,4 +1,4 @@
 (fp_lib_table
-  (version 7)
-  (lib (name "pmw3610_pcb")(type "KiCad")(uri "${KIPRJMOD}/pmw3610_pcb.pretty")(options "")(descr ""))
+	(version 7)
+	(lib (name "ZiTe_Lib") (type "KiCad") (uri "${KIPRJMOD}/ziteh_kicad_lib/ZiTe_Lib.pretty") (options "") (descr ""))
 )

@@ -523,12 +523,20 @@
         "clearance": 0.2,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
+      },
+      {
+        "name": "SensorPin",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(255, 5, 45)",
+        "tuning_profile": "",
+        "wire_width": 12
       }
     ],
     "meta": {
@@ -544,6 +552,18 @@
       {
         "netclass": "Power",
         "pattern": "*V*"
+      },
+      {
+        "netclass": "SensorPin",
+        "pattern": "/CN"
+      },
+      {
+        "netclass": "SensorPin",
+        "pattern": "/CP"
+      },
+      {
+        "netclass": "SensorPin",
+        "pattern": "/VCP"
       }
     ]
   },
@@ -567,7 +587,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "production/pmw3610_pcb.csv",
+    "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -653,6 +673,12 @@
           "label": "JLCPCB Part #",
           "name": "JLCPCB Part #",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": true
         }
       ],
       "filter_string": "",
@@ -711,7 +737,7 @@
         "uuid": "0a24e726-7b2f-42a2-8e64-ccc5f26dfd32"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U3",
     "variants": []
   },
   "sheets": [

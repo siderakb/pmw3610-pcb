@@ -1,0 +1,3 @@
+[submodule "ziteh_kicad_lib"]
+	path = ziteh_kicad_lib
+	url = https://github.com/ziteh/kicad-lib.git

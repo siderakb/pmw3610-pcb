@@ -1,4 +1,4 @@
 (sym_lib_table
-  (version 7)
-  (lib (name "pmw3610_pcb")(type "KiCad")(uri "${KIPRJMOD}/pmw3610_pcb.kicad_sym")(options "")(descr ""))
+	(version 7)
+	(lib (name "ZiTe_Lib") (type "KiCad") (uri "${KIPRJMOD}/ziteh_kicad_lib/ZiTe_Lib.kicad_sym") (options "") (descr ""))
 )

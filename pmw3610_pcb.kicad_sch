@@ -1673,6 +1673,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ZiTe_Lib_dev:TPS7A0218PDBV"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS7A0218PDBV"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Nanopower IQ, 25-nA, 200-mA, Low-Dropout Voltage Regulator With Fast Transient Response"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TPS7A0218PDBVR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part #" "C3748843"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS7A0218PDBV_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "pmw3610_pcb:PMW3610DM-SUDU"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2039,172 +2226,6 @@
 						)
 					)
 					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "pmw3610_pcb:TLV74318PDBVR"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TLV74318PDBVR"
-				(at 0 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-				(at 0 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "LDO Voltage Regulators 300-mA low-IQ low-dropout (LDO) voltage regulator with enable 5-SOT-23 -40 to 125"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TLV74318PDBVR_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TLV74318PDBVR_1_1"
-				(pin power_in line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2603,16 +2624,16 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "U2 (TLV74318) can be replaced with RT9193-18GB; use 22 nF for C10"
+	(text "Transient Supply Current: 60 mA Max.\nDC supply Current@Run: 0.6 mA Typ.\nPower supply rise time (0 to VDD): 1 ms Min."
 		(exclude_from_sim no)
-		(at 22.86 168.91 0)
+		(at 102.87 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "47c4afdb-b0c7-4bc2-a429-24ccc3bbd992")
+		(uuid "1bdfb560-8304-4ce1-bf38-94b382cadc19")
 	)
 	(text "Sensor"
 		(exclude_from_sim no)
@@ -2628,7 +2649,7 @@
 	)
 	(text "Power"
 		(exclude_from_sim no)
-		(at 24.13 118.11 0)
+		(at 24.13 120.65 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2638,9 +2659,20 @@
 		)
 		(uuid "60ad80e2-e5aa-4509-925d-53c5412f4fd5")
 	)
+	(text "Sensor pin (CP, CN & VCP):\nKeep the capacitors as close as possible to the sensor\nusing short and direct circuit traces,\npreferably each trace is less than 5mm long and greater than 20 mil wide."
+		(exclude_from_sim no)
+		(at 16.51 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b5c1fa7-ed91-483b-929e-fb658ec844b3")
+	)
 	(text "Mounting Hole"
 		(exclude_from_sim no)
-		(at 198.12 118.11 0)
+		(at 198.12 120.65 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2649,6 +2681,28 @@
 			)
 		)
 		(uuid "9192c32e-4648-40b3-b89f-c84869f6a5fe")
+	)
+	(text "Detail#1\n- Dielectric material: X7R\n- Tolerancs: +-10%\n- Rated Working Voltage: 6.3V - 16V"
+		(exclude_from_sim no)
+		(at 107.95 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a5a6cc60-1dc8-4448-83e1-42f026929f61")
+	)
+	(text "Ref: PMS0003-PMW3610DM-SUDU-DS-R2.4-170914.pdf"
+		(exclude_from_sim no)
+		(at 17.78 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b1985337-f1eb-4241-8756-47ea45401e3f")
 	)
 	(text "NC: Not Connected"
 		(exclude_from_sim no)
@@ -2673,9 +2727,9 @@
 		)
 		(uuid "d66da099-502d-4e01-b6a2-69fad058c5a1")
 	)
-	(text "VDD:   1.7V~2.1V, 1.8V Typical.\nVDDIO: 1.7V~3.3V, 1.8V Typical."
+	(text "VDD:   1.7V - 2.1V, 1.8V Typ., 2.2V Abs. Max.\nVDDIO: 1.7V - 3.3V, 1.8V Typ., 3.4V Abs. Max.\n\nApply power to VDD and VDDIO in any order,\nwith the delay of no more than 100us in between each supply."
 		(exclude_from_sim no)
-		(at 62.23 43.18 0)
+		(at 17.78 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2683,12 +2737,6 @@
 			(justify left bottom)
 		)
 		(uuid "f702c917-6865-46bc-9027-909d0f5d949f")
-	)
-	(junction
-		(at 54.61 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0df98810-7f1d-42da-ac4e-d986be55d84c")
 	)
 	(junction
 		(at 77.47 146.05)
@@ -2721,10 +2769,10 @@
 		(uuid "40a9bae1-2610-49a3-9730-0d52ec17c412")
 	)
 	(junction
-		(at 66.04 157.48)
+		(at 49.53 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "462ac658-2ca1-4a69-b515-45a542757249")
+		(uuid "485a22d7-b493-43a9-93c7-7101bd265e1c")
 	)
 	(junction
 		(at 49.53 46.99)
@@ -2745,16 +2793,16 @@
 		(uuid "9ecad176-90e3-450f-b37e-9497b0860f35")
 	)
 	(junction
+		(at 48.26 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1a3eba6-5178-4c68-8d07-4a269e676a23")
+	)
+	(junction
 		(at 34.29 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b2952788-3f85-4bcb-aa2e-35c1f34d221e")
-	)
-	(junction
-		(at 43.18 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf90fb95-f99a-4de7-abf1-6395987ef301")
 	)
 	(junction
 		(at 69.85 69.85)
@@ -2774,12 +2822,6 @@
 		(color 0 0 0 0)
 		(uuid "f859db30-a771-4fc1-b89a-6bc573584500")
 	)
-	(junction
-		(at 49.53 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ffccca60-1046-48cb-a8a7-fa5ac4903a1b")
-	)
 	(no_connect
 		(at 243.84 66.04)
 		(uuid "bbc0c4ec-15f4-4507-a99b-5966525a45e3")
@@ -2790,7 +2832,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 146.05) (xy 121.92 146.05)
+			(xy 119.38 146.05) (xy 121.92 146.05)
 		)
 		(stroke
 			(width 0)
@@ -2810,16 +2852,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 59.69) (xy 71.12 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08e329a1-9a73-4a8f-8681-a855b8a3972d")
-	)
-	(wire
-		(pts
 			(xy 69.85 69.85) (xy 71.12 69.85)
 		)
 		(stroke
@@ -2830,23 +2862,23 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 156.21) (xy 54.61 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dac78dd-8a54-489c-a395-d7e48f5395b0")
-	)
-	(wire
-		(pts
-			(xy 120.65 146.05) (xy 120.65 143.51)
+			(xy 119.38 146.05) (xy 119.38 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1131de31-99dc-4229-890d-cf39ba10995c")
+	)
+	(wire
+		(pts
+			(xy 48.26 90.17) (xy 66.04 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "124a007a-6cae-43fc-b244-9a06ab6c881f")
 	)
 	(wire
 		(pts
@@ -2868,19 +2900,9 @@
 		)
 		(uuid "17b7f708-9f46-4127-b435-53c13eec5c5c")
 	)
-	(wire
-		(pts
-			(xy 54.61 157.48) (xy 66.04 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18d29dde-cea1-4b2a-9ec4-d7622d2c258b")
-	)
 	(polyline
 		(pts
-			(xy 177.8 110.49) (xy 177.8 165.1)
+			(xy 177.8 114.3) (xy 177.8 165.1)
 		)
 		(stroke
 			(width 0)
@@ -2897,16 +2919,6 @@
 			(type default)
 		)
 		(uuid "24b150d7-6493-4c28-af84-cdd51edea346")
-	)
-	(wire
-		(pts
-			(xy 66.04 153.67) (xy 66.04 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ae6cc83-ef0b-4710-99e4-7c3eba1625a2")
 	)
 	(wire
 		(pts
@@ -2970,7 +2982,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 157.48) (xy 54.61 158.75)
+			(xy 58.42 156.21) (xy 58.42 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3000,7 +3012,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 83.82) (xy 49.53 82.55)
+			(xy 48.26 83.82) (xy 48.26 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3020,7 +3032,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 157.48) (xy 54.61 157.48)
+			(xy 39.37 157.48) (xy 77.47 157.48)
 		)
 		(stroke
 			(width 0)
@@ -3030,7 +3042,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 143.51) (xy 133.35 146.05)
+			(xy 134.62 143.51) (xy 134.62 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3080,7 +3092,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 146.05) (xy 39.37 146.05)
+			(xy 39.37 146.05) (xy 49.53 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3150,6 +3162,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 146.05) (xy 77.47 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67138a06-12c5-4730-be2e-1dbe09fb4177")
+	)
+	(wire
+		(pts
 			(xy 190.5 63.5) (xy 190.5 77.47)
 		)
 		(stroke
@@ -3170,7 +3192,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 91.44) (xy 49.53 90.17)
+			(xy 48.26 91.44) (xy 48.26 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3220,7 +3242,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 82.55) (xy 66.04 82.55)
+			(xy 48.26 82.55) (xy 66.04 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3230,13 +3252,13 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 90.17) (xy 66.04 90.17)
+			(xy 71.12 64.77) (xy 66.04 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7f2322e8-43ae-47dc-ac77-4a942f43aed5")
+		(uuid "800616e4-129f-4aed-8f9f-f8e4259e30b2")
 	)
 	(wire
 		(pts
@@ -3280,7 +3302,7 @@
 	)
 	(polyline
 		(pts
-			(xy 152.4 12.7) (xy 152.4 110.49)
+			(xy 152.4 12.7) (xy 152.4 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3310,16 +3332,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 157.48) (xy 77.47 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "986e8be7-decb-4f69-ab04-e7c7e9a33d70")
-	)
-	(wire
-		(pts
 			(xy 69.85 72.39) (xy 69.85 69.85)
 		)
 		(stroke
@@ -3330,7 +3342,7 @@
 	)
 	(polyline
 		(pts
-			(xy 12.7 110.49) (xy 284.48 110.49)
+			(xy 12.7 114.3) (xy 284.48 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3347,6 +3359,16 @@
 			(type default)
 		)
 		(uuid "a0c3b60d-f788-419d-8b3e-637769e1fde0")
+	)
+	(wire
+		(pts
+			(xy 66.04 59.69) (xy 71.12 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2aad576-2309-4605-83c9-a3d20ed6aa39")
 	)
 	(wire
 		(pts
@@ -3370,7 +3392,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 148.59) (xy 43.18 148.59)
+			(xy 49.53 148.59) (xy 50.8 148.59)
 		)
 		(stroke
 			(width 0)
@@ -3390,7 +3412,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 90.17) (xy 49.53 88.9)
+			(xy 48.26 90.17) (xy 48.26 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3410,16 +3432,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 148.59) (xy 64.77 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b50ff695-6c4d-44a4-a048-93862a333d89")
-	)
-	(wire
-		(pts
 			(xy 237.49 73.66) (xy 243.84 73.66)
 		)
 		(stroke
@@ -3427,6 +3439,16 @@
 			(type default)
 		)
 		(uuid "ba30530a-c9d3-48ab-8683-2423b396dd7a")
+	)
+	(wire
+		(pts
+			(xy 49.53 146.05) (xy 50.8 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcc28342-073e-4ed0-9ee8-73e64c3a6db3")
 	)
 	(wire
 		(pts
@@ -3490,7 +3512,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 146.05) (xy 132.08 146.05)
+			(xy 134.62 146.05) (xy 132.08 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3507,16 +3529,6 @@
 			(type default)
 		)
 		(uuid "db349c95-7a8f-4168-b317-cbc53aefddef")
-	)
-	(wire
-		(pts
-			(xy 66.04 64.77) (xy 71.12 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc72ef12-9742-4880-bb8d-d912d8763556")
 	)
 	(wire
 		(pts
@@ -3590,16 +3602,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 146.05) (xy 43.18 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea5ffcd7-623a-43b2-9fc3-1ed0ed18cffa")
-	)
-	(wire
-		(pts
 			(xy 191.77 63.5) (xy 190.5 63.5)
 		)
 		(stroke
@@ -3630,16 +3632,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 146.05) (xy 77.47 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0fc858b-6e65-4709-9ff2-cdefed855e63")
-	)
-	(wire
-		(pts
 			(xy 82.55 91.44) (xy 82.55 88.9)
 		)
 		(stroke
@@ -3660,7 +3652,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 146.05) (xy 43.18 148.59)
+			(xy 49.53 146.05) (xy 49.53 148.59)
 		)
 		(stroke
 			(width 0)
@@ -3706,14 +3698,14 @@
 				(type solid)
 			)
 		)
-		(column_widths 24.13 22.86)
+		(column_widths 27.94 22.86)
 		(row_heights 2.54 3.81 3.81 7.62)
 		(uuid "5d5656af-38a2-4e60-96d7-73362d1e393d")
 		(cells
-			(table_cell "JP1"
+			(table_cell "VDDIO_SRC"
 				(exclude_from_sim no)
 				(at 107.95 158.75 0)
-				(size 24.13 2.54)
+				(size 27.94 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -3730,7 +3722,7 @@
 			)
 			(table_cell "Description"
 				(exclude_from_sim no)
-				(at 132.08 158.75 0)
+				(at 135.89 158.75 0)
 				(size 22.86 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -3749,7 +3741,7 @@
 			(table_cell "2 and 1 shorted; 3 NC"
 				(exclude_from_sim no)
 				(at 107.95 161.29 0)
-				(size 24.13 3.81)
+				(size 27.94 3.81)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -3765,7 +3757,7 @@
 			)
 			(table_cell "VDDIO = VIN"
 				(exclude_from_sim no)
-				(at 132.08 161.29 0)
+				(at 135.89 161.29 0)
 				(size 22.86 3.81)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -3783,7 +3775,7 @@
 			(table_cell "2 and 3 shorted; 1 NC"
 				(exclude_from_sim no)
 				(at 107.95 165.1 0)
-				(size 24.13 3.81)
+				(size 27.94 3.81)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -3799,7 +3791,7 @@
 			)
 			(table_cell "VDDIO = VDD = 1.8V"
 				(exclude_from_sim no)
-				(at 132.08 165.1 0)
+				(at 135.89 165.1 0)
 				(size 22.86 3.81)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -3817,7 +3809,7 @@
 			(table_cell "1, 2 and 3 shorted"
 				(exclude_from_sim no)
 				(at 107.95 168.91 0)
-				(size 24.13 7.62)
+				(size 27.94 7.62)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -3833,7 +3825,7 @@
 			)
 			(table_cell "VDDIO = VDD = VIN (LDO bypass)"
 				(exclude_from_sim no)
-				(at 132.08 168.91 0)
+				(at 135.89 168.91 0)
 				(size 22.86 7.62)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -3849,6 +3841,36 @@
 				(uuid "fde936d8-8bb8-47a8-bde8-59a2b4955ef7")
 			)
 		)
+	)
+	(label "VCP"
+		(at 71.12 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4b637846-75c0-429f-bef2-1d1646000d15")
+	)
+	(label "CP"
+		(at 71.12 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5dd63e52-5bbc-4858-8cb7-d873f0f1788c")
+	)
+	(label "CN"
+		(at 71.12 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f74f4ad8-9089-4841-8494-c415b805f237")
 	)
 	(global_label "nRESET"
 		(shape input)
@@ -4222,7 +4244,7 @@
 		(dnp no)
 		(uuid "094e2dc8-c33b-4406-b06c-c510a15f9cf2")
 		(property "Reference" "JP1"
-			(at 127 142.24 0)
+			(at 127 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4231,16 +4253,14 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_3_Open"
-			(at 125.73 143.51 90)
-			(hide yes)
+		(property "Value" "VDDIO_SRC"
+			(at 127 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels"
@@ -4348,7 +4368,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pmw3610_pcb:PMW3610DM-SUDU 16Pin"
+		(property "Footprint" "ZiTe_Lib_dev:Sensor_PMW3610DM-SUDU_DIP-16"
 			(at 82.55 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4370,8 +4390,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Optical mouse sensor"
 			(at 82.55 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4392,6 +4413,17 @@
 			)
 		)
 		(property "MFR. Part #" "PMW3610DM-SUDU"
+			(at 82.55 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PMW3610DM-SUDU"
 			(at 82.55 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4661,7 +4693,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 120.65 143.51 0)
+		(at 119.38 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4671,7 +4703,7 @@
 		(dnp no)
 		(uuid "316949bb-de39-414a-b8c4-839f48e0dba3")
 		(property "Reference" "#PWR017"
-			(at 120.65 147.32 0)
+			(at 119.38 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4682,7 +4714,7 @@
 			)
 		)
 		(property "Value" "VIN"
-			(at 120.65 139.7 0)
+			(at 119.38 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4692,7 +4724,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 143.51 0)
+			(at 119.38 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4703,7 +4735,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 143.51 0)
+			(at 119.38 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4714,7 +4746,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 120.65 143.51 0)
+			(at 119.38 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4818,7 +4850,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -4835,7 +4867,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_PinHeader"
+		(property "Value" "PinHeader"
 			(at 199.39 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4930,17 +4962,18 @@
 				)
 			)
 		)
-		(property "Value" "Conn_FPC"
-			(at 256.54 68.58 0)
+		(property "Value" "FPC"
+			(at 251.46 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "pmw3610_pcb:FPC_8P_0.5mm_AFC01-S08FCA-00"
+		(property "Footprint" "ZiTe_Lib_dev:Conn_AFC01-S08FCA-00_FPC_8P_P0.5mm_PinReversed"
 			(at 248.92 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5431,7 +5464,7 @@
 		(dnp no)
 		(uuid "5dbfc3f0-9e7b-43c7-9e2a-5186fc9e7ee6")
 		(property "Reference" "C4"
-			(at 63.5 60.9663 0)
+			(at 63.5 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5442,7 +5475,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 63.5 63.5063 0)
+			(at 63.5 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5504,6 +5537,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Note" "See Detail#1"
+			(at 63.5 64.7637 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "1"
@@ -5623,7 +5667,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 54.61 158.75 0)
+		(at 58.42 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5633,7 +5677,7 @@
 		(dnp no)
 		(uuid "650042b7-0bc1-4296-9fb5-bf9beebc6d92")
 		(property "Reference" "#PWR010"
-			(at 54.61 165.1 0)
+			(at 58.42 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5644,7 +5688,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 54.61 162.56 0)
+			(at 58.42 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5654,7 +5698,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 54.61 158.75 0)
+			(at 58.42 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5665,7 +5709,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 158.75 0)
+			(at 58.42 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5676,7 +5720,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 54.61 158.75 0)
+			(at 58.42 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5699,7 +5743,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 49.53 86.36 0)
+		(at 48.26 86.36 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5710,7 +5754,7 @@
 		(dnp no)
 		(uuid "6de322d7-a887-45f9-9355-526fc6e66980")
 		(property "Reference" "C6"
-			(at 46.99 85.0963 0)
+			(at 45.72 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5721,7 +5765,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 46.99 87.6363 0)
+			(at 45.72 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5732,7 +5776,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 49.53 86.36 0)
+			(at 48.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5743,7 +5787,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 86.36 0)
+			(at 48.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5754,7 +5798,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 49.53 86.36 0)
+			(at 48.26 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5764,7 +5808,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C15850"
-			(at 49.53 86.36 0)
+			(at 48.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5775,7 +5819,7 @@
 			)
 		)
 		(property "MFR. Part #" "CL21A106KAYNNNE"
-			(at 49.53 86.36 0)
+			(at 48.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5783,6 +5827,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Note" "See Detail#1"
+			(at 45.72 88.8937 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "1"
@@ -6030,7 +6085,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 49.53 91.44 0)
+		(at 48.26 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6040,7 +6095,7 @@
 		(dnp no)
 		(uuid "78afd94d-3f57-405d-afd4-4b9c45149d7c")
 		(property "Reference" "#PWR06"
-			(at 49.53 97.79 0)
+			(at 48.26 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6051,7 +6106,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 95.25 0)
+			(at 48.26 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6061,7 +6116,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 91.44 0)
+			(at 48.26 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6072,7 +6127,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 91.44 0)
+			(at 48.26 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6083,7 +6138,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 49.53 91.44 0)
+			(at 48.26 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6385,8 +6440,8 @@
 		)
 	)
 	(symbol
-		(lib_id "pmw3610_pcb:TLV74318PDBVR")
-		(at 54.61 148.59 0)
+		(lib_id "ZiTe_Lib_dev:TPS7A0218PDBV")
+		(at 58.42 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6397,7 +6452,7 @@
 		(fields_autoplaced yes)
 		(uuid "96342820-9854-4a88-bd21-f6d78c64b235")
 		(property "Reference" "U2"
-			(at 54.61 138.43 0)
+			(at 58.42 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6407,7 +6462,7 @@
 			)
 		)
 		(property "Value" "TLV74318PDBVR"
-			(at 54.61 140.97 0)
+			(at 58.42 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6416,8 +6471,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5_HandSoldering"
-			(at 54.61 142.24 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 58.42 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6428,7 +6483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 148.59 0)
+			(at 58.42 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6438,8 +6493,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 54.61 148.59 0)
+		(property "Description" "Nanopower IQ, 25-nA, 200-mA, Low-Dropout Voltage Regulator With Fast Transient Response"
+			(at 58.42 148.59 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6448,8 +6504,8 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C485152"
-			(at 54.61 148.59 0)
+		(property "JLCPCB Part #" "C3748843"
+			(at 58.42 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6460,7 +6516,18 @@
 			)
 		)
 		(property "MFR. Part #" "TLV74318PDBVR"
-			(at 54.61 148.59 0)
+			(at 58.42 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS7A0218PDBVR"
+			(at 58.42 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6496,7 +6563,7 @@
 	)
 	(symbol
 		(lib_id "power:+1V8")
-		(at 133.35 143.51 0)
+		(at 134.62 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6506,7 +6573,7 @@
 		(dnp no)
 		(uuid "b09e7ec4-3f12-4329-a893-a44ca247380f")
 		(property "Reference" "#PWR08"
-			(at 133.35 147.32 0)
+			(at 134.62 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6517,7 +6584,7 @@
 			)
 		)
 		(property "Value" "+1V8"
-			(at 133.35 139.7 0)
+			(at 134.62 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6527,7 +6594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 143.51 0)
+			(at 134.62 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6538,7 +6605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 143.51 0)
+			(at 134.62 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6549,7 +6616,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 133.35 143.51 0)
+			(at 134.62 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6813,7 +6880,7 @@
 		(dnp no)
 		(uuid "d1e5adc9-70b1-49dd-8714-0383a9a670b5")
 		(property "Reference" "C7"
-			(at 63.5 85.0963 0)
+			(at 63.5 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6824,7 +6891,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 63.5 87.6363 0)
+			(at 63.5 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6886,6 +6953,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Note" "See Detail#1"
+			(at 63.5 88.8937 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "1"
@@ -7176,108 +7254,6 @@
 			(project "pmw3610_pcb"
 				(path "/0a24e726-7b2f-42a2-8e64-ccc5f26dfd32"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 66.04 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp yes)
-		(uuid "dd039357-3c42-4cd5-b6b9-050698076d80")
-		(property "Reference" "C10"
-			(at 68.58 149.8663 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22nF"
-			(at 68.58 152.4063 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 66.04 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 66.04 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C21122"
-			(at 66.04 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFR. Part #" "CL10B223KB8NNNC"
-			(at 66.04 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5d4d0f23-4441-4c02-a0ec-b85e44bf8d8b")
-		)
-		(pin "2"
-			(uuid "edb3de7a-b0f0-40af-9a24-cc80d0bf13db")
-		)
-		(instances
-			(project "pmw3610_pcb"
-				(path "/0a24e726-7b2f-42a2-8e64-ccc5f26dfd32"
-					(reference "C10")
 					(unit 1)
 				)
 			)
